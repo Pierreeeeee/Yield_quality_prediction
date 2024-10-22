@@ -1,7 +1,27 @@
-# Projet Soudure TD3 groupe 3
+# Projet *Prédiction de la qualité de soudures* TD3 groupe 3
 
+## Introduction
 
+Dans le contexte industriel actuel, la qualité des soudures joue un rôle fondamental, notamment dans des secteurs critiques comme l’énergie (éoliennes), l’aérospatiale ou encore la construction navale. Ces industries sont fortement dépendantes de l'expertise des soudeurs, ce qui crée une incertitude liée à la subjectivité humaine et à la transmission des connaissances, principalement basée sur l'expérience. Or, avec le développement des techniques d'intelligence artificielle et de l'accès croissant aux données, une opportunité se présente pour capturer, standardiser et enrichir cette expertise via l’analyse de données.
 
+Le projet proposé s'inscrit dans cette démarche d’optimisation industrielle : il vise à prédire la qualité des soudures à partir de [données issues de processus de soudage sur des aciers](https://www.phase-trans.msm.cam.ac.uk/map/data/materials/welddb-b.html). Cet enjeu est d’autant plus important qu'il touche des secteurs pesant plusieurs milliards d’euros. L'objectif est non seulement d'optimiser la production en diminuant la dépendance à l'expertise humaine, mais aussi de découvrir de nouveaux schémas qui pourraient améliorer la qualité des soudures à partir de l’exploration de données.
+
+## Composition du groupe
+- Rayane BOUAÏTA
+- Erwan DAVID
+- Pierre EL ANATI
+- Guillaume FAYNOT
+- Gabriel TRIER
+
+## Archiecture du projet
+
+Pour un maximum de clareté, nous avons choisi d'intégrer tout notre code dans un notebook python, permettant d'aisément ajouter des explications sur le code et interpréter les résultats obtenus.
+
+## Organisation
+Pour mener à bien ce projet, nous nous sommes organisé de la manière suivante. Nous avons également utilisé un diagramme de Gantt pour suivre l'évolution de nos travaux.
+
+INSERER DIAGRAMME DE GANTT
+<!--
 ## Getting started
 
 To make it easy for you to get started with GitLab, here's a list of recommended next steps.
@@ -91,3 +111,5 @@ For open source projects, say how it is licensed.
 
 ## Project status
 If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+
+ -->
