@@ -1,5 +1,7 @@
 # Projet *Prédiction de la qualité de soudures* TD3 groupe 3
 
+![Image soudure](./soudure.jpg)
+
 ## Introduction
 
 Dans le contexte industriel actuel, la qualité des soudures joue un rôle fondamental, notamment dans des secteurs critiques comme l’énergie (éoliennes), l’aérospatiale ou encore la construction navale. Ces industries sont fortement dépendantes de l'expertise des soudeurs, ce qui crée une incertitude liée à la subjectivité humaine et à la transmission des connaissances, principalement basée sur l'expérience. Or, avec le développement des techniques d'intelligence artificielle et de l'accès croissant aux données, une opportunité se présente pour capturer, standardiser et enrichir cette expertise via l’analyse de données.
