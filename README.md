@@ -1,6 +1,6 @@
 # Projet *Prédiction de la qualité de soudures* TD3 groupe 3
 
-![Image soudure](./soudure.jpg)
+![Image soudure](./figures/soudure.jpg)
 
 ## Introduction
 
