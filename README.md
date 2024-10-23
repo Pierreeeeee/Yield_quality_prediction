@@ -1,6 +1,6 @@
 # Projet *Prédiction de la qualité de soudures* TD3 groupe 3
 
-![Image soudure](./soudure.jpg)
+![Image soudure](./figures/soudure.jpg)
 
 ## Introduction
 
@@ -22,7 +22,7 @@ Pour un maximum de clareté, nous avons choisi d'intégrer tout notre code dans 
 ## Organisation
 Pour mener à bien ce projet, nous nous sommes organisé de la manière suivante. Nous avons également utilisé un diagramme de Gantt pour suivre l'évolution de nos travaux.
 
-INSERER DIAGRAMME DE GANTT
+![Image Gantt](./figures/suivi projet.png)
 <!--
 ## Getting started
 
