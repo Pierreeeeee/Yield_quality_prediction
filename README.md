@@ -22,7 +22,7 @@ Pour un maximum de clareté, nous avons choisi d'intégrer tout notre code dans 
 ## Organisation
 Pour mener à bien ce projet, nous nous sommes organisé de la manière suivante. Nous avons également utilisé un diagramme de Gantt pour suivre l'évolution de nos travaux.
 
-![Image Gantt](./figures/suivi projet.png)
+![Image Gantt](./figures/suivi_projet.png)
 <!--
 ## Getting started
 
